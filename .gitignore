@@ -1,0 +1,15 @@
+# Model files
+*.gguf
+
+# llama binaries
+llama-*/
+
+# Go
+backend/bin/
+backend/*.exe
+
+# Temp files
+*.log
+*.tmp
+
+release/
