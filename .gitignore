@@ -11,5 +11,3 @@ backend/*.exe
 # Temp files
 *.log
 *.tmp
-
-release/
